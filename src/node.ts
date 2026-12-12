@@ -1,4 +1,4 @@
-import { serveStatic } from "hono/bun";
+import { serveStatic } from "@hono/bun";
 
 import { createApp } from "./app.ts";
 import { getServices, runtime } from "./runtime/node.ts";
