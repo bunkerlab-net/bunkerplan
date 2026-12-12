@@ -38,6 +38,7 @@
     "@better-auth/drizzle-adapter": "^1.7.30",
     "@better-auth/passkey": "^1.7.30",
     "@elastic/ecs-pino-format": "^1.5.0",
+    "@hono/bun": "^1.0.1",
     "better-auth": "^1.7.30",
     "drizzle-orm": "^0.45.4",
     "hono": "^5.0.1",
