@@ -33,16 +33,16 @@
     "typecheck:only": "bun --check"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.1189.0",
+    "@aws-sdk/client-s3": "^3.1193.0",
     "@better-auth/api-key": "^1.7.30",
     "@better-auth/drizzle-adapter": "^1.7.30",
     "@better-auth/passkey": "^1.7.30",
     "@elastic/ecs-pino-format": "^1.5.0",
-    "@hono/bun": "^1.0.1",
+    "@hono/bun": "^1.0.2",
     "better-auth": "^1.7.30",
     "drizzle-orm": "^0.45.4",
-    "hono": "^5.0.1",
-    "ioredis": "^6.1.1",
+    "hono": "^5.0.3",
+    "ioredis": "^6.2.0",
     "nanoid": "^6.0.2",
     "parse5": "^8.1.1",
     "parse5-sax-parser": "^8.0.1",
@@ -52,18 +52,18 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261209.1",
+    "@cloudflare/workers-types": "^5.20261216.1",
     "@happy-dom/global-registrator": "^21.0.4",
-    "@scalar/api-reference": "^1.88.0",
-    "@scalar/openapi-parser": "^0.29.35",
+    "@scalar/api-reference": "^1.88.2",
+    "@scalar/openapi-parser": "^0.29.37",
     "@types/bun": "^1.4.5",
     "@types/pg": "^8.23.1",
     "auth": "^1.7.30",
     "drizzle-kit": "^0.31.11",
     "miniflare": "^5.20260915.0-alpha",
-    "oxlint": "^1.97.0",
+    "oxlint": "^1.98.0",
     "sort-package-json": "^4.1.0",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.176.0"
   },
   "peerDependencies": {
     "typescript": "^7.0.2"
